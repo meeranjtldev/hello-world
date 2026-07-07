@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Hello World</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <a class="brand" href="hello-world.html">Hello</a>
+    <div class="nav-links">
+      <a href="hello-world.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="active" href="contact.html" aria-current="page">Contact</a>
+    </div>
+  </nav>
+
+  <main class="hero page" aria-label="Contact page">
+    <i class="spark"></i>
+    <i class="spark"></i>
+    <i class="spark"></i>
+    <i class="spark"></i>
+    <section class="content split">
+      <div>
+        <p class="kicker">Keep the signal bright</p>
+        <h1>Contact <span>Us</span></h1>
+      </div>
+      <form class="panel contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name">
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com">
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="Write something brilliant"></textarea>
+        </label>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
